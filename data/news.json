@@ -1,4 +1,20 @@
 {
+    "froehliche-weihnachten-2026": {
+      "title": "Fröhliche Weihnachten",
+      "date": "04.12.2026",
+      "category": "allgemein",
+      "image": "/images/news/detailed_news/christbaum.webp",
+      "summary": "Ein Jahr voller Herausforderungen neigt sich dem Ende! Vielen Dank für Ihr Vertrauen.",
+      "content": "<p>Ein Jahr voller Herausforderungen neigt sich dem Ende! Vielen Dank für Ihr Vertrauen und die angenehme und zielführende Zusammenarbeit. Auch für das kommende Jahr freuen wir uns wieder auf spannende Projekte mit Ihnen!</p><p>Ihnen, Ihrer Familie und Ihrer Belegschaft wünschen wir ein schönes Fest mit Stunden der Ruhe und Erholung und ein rundum glückliches, gesundes und erfolgreiches Jahr 2027.</p>"
+    },
+    "raeumbohrungen-havariebecken-2026": {
+      "title": "Präzisionsarbeit auf engstem Raum",
+      "date": "27.11.2026",
+      "category": "projekte",
+      "image": "/images/news/raeumbohrungen/baugrube.webp",
+      "summary": "Zwei Räumbohrungen DN 800 und DN 1000 zwischen vorhandenen Bohrpfählen hindurch in ein teilunterkellertes Bestandsgebäude – für die Versorgungsleitungen des neuen Havariebeckens und des Misch- und Ausgleichsbeckens.",
+      "content": "<p>Präzisionsarbeit auf engstem Raum: Im Zuge des Neubaus des Havariebeckens und des Misch- und Ausgleichsbeckens (MAB) für die Milchwerke Jäger erfolgen zwei Räumbohrungen DN 800 und DN 1000 zwischen den vorhandenen Bohrpfählen hindurch in das teilunterkellerte Bestandsgebäude.</p><p>Die eingebrachten Schutzrohre dienen der Durchführung mehrerer Versorgungsleitungen für die neuen Becken. Eine technisch anspruchsvolle Umsetzung mit minimalem Spielraum.</p><div style='display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 2rem 0;'><figure><img src='/images/news/raeumbohrungen/schutzrohr.webp' style='width:100%; height:260px; object-fit:cover; border-radius:4px;' alt='Bohrgerät und Schutzrohr in der Baugrube'><figcaption style='font-size: 0.8rem; color: #666; margin-top: 5px;'>Bohrgerät und Schutzrohr in der Baugrube</figcaption></figure><figure><img src='/images/news/raeumbohrungen/durchfuehrung.webp' style='width:100%; height:260px; object-fit:cover; border-radius:4px;' alt='Schutzrohre im Keller des Bestandsgebäudes'><figcaption style='font-size: 0.8rem; color: #666; margin-top: 5px;'>Ankunft der Schutzrohre im Bestandsgebäude</figcaption></figure></div>"
+    },
     "fortschritt-maedchenschule-chato-2026": {
       "title": "Update: Baufortschritt an der Mädchenschule Chato",
       "date": "04.03.2026",
